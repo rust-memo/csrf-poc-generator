@@ -1,0 +1,5 @@
+Uuid: c01389c8-9408-43b4-b083-584bcbeabd54
+ExtensionType: 1
+EntryPoint: build/libs/csrf-poc-generator-1.0.0.jar
+BuildCommand: ./gradlew clean test jar
+BurpVersion: 2025.11
